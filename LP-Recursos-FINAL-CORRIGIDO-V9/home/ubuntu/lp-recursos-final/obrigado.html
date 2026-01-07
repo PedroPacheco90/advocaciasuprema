@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado! Seu Acesso Está Quase Liberado</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .thank-you-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+        .thank-you-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .thank-you-content img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: var(--spacing-md);
+            border: 4px solid var(--accent-gold);
+        }
+        .progress-bar-container {
+            width: 100%;
+            background-color: var(--dark-gray);
+            border-radius: 50px;
+            margin: var(--spacing-md) 0 var(--spacing-lg);
+            height: 30px;
+            overflow: hidden;
+            position: relative;
+        }
+        .progress-bar {
+            width: 90%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-green) 0%, #00CC52 100%);
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            font-weight: 700;
+            color: var(--primary-black);
+            transition: width 2s ease-out;
+        }
+        .proof-prints-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            margin: var(--spacing-xl) 0;
+        }
+        .proof-print-placeholder {
+            background-color: var(--dark-gray);
+            height: 150px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+            border: 1px dashed var(--medium-gray);
+        }
+        .whatsapp-button {
+            background-color: #25D366;
+            color: var(--primary-black);
+            padding: 1.25rem 2.5rem;
+            font-size: 1.125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            display: inline-block;
+            margin-bottom: var(--spacing-md);
+        }
+        .whatsapp-button:hover {
+            background-color: #1EBE55;
+        }
+    </style>
+</head>
+<body>
+    <section class="thank-you-section">
+        <div class="container thank-you-content">
+            
+            <img src="assets/novas3.jpg" alt="Dr. Sergue Barros" loading="eager">
+            
+            <h1 class="hero-headline" style="color: var(--primary-green);">
+                Falta Somente 1 Passo!
+            </h1>
+            
+            <p class="hero-subheadline" style="color: var(--primary-white); margin-bottom: var(--spacing-sm);">
+                Sua pré-inscrição foi registrada com sucesso.
+            </p>
+            
+            <div class="progress-bar-container">
+                <div class="progress-bar">90% Concluído</div>
+            </div>
+            
+            <h2 style="color: var(--accent-gold); font-size: 1.5rem; margin-bottom: var(--spacing-md);">
+                Para Liberar Seu Acesso Imediato, Clique no Botão Abaixo:
+            </h2>
+            
+            <a href="https://wa.me/556792450886?text=Olá! Meu nome é [NOME DO LEAD] e acabei de me pré-inscrever na Landing Page Recursos na Prática. Gostaria de liberar meu acesso e tirar minhas dúvidas com o comercial." 
+               class="whatsapp-button" 
+               target="_blank">
+                FALAR COM O COMERCIAL NO WHATSAPP
+            </a>
+            
+            <p style="color: var(--medium-gray); font-size: 0.9rem;">
+                Você será atendido pela equipe de suporte do Dr. Sergue.
+            </p>
+
+            <h3 style="color: var(--primary-white); margin-top: var(--spacing-xl);">
+                Resultados Reais de Quem Já Aplicou o Método:
+            </h3>
+            
+            <div class="proof-prints-grid">
+                <div class="proof-print-placeholder">
+                    [Espaço para Print de Prova 1]
+                    <br>
+                    (Insira aqui uma imagem de resultado)
+                </div>
+                <div class="proof-print-placeholder">
+                    [Espaço para Print de Prova 2]
+                    <br>
+                    (Insira aqui uma imagem de resultado)
+                </div>
+                <div class="proof-print-placeholder">
+                    [Espaço para Print de Prova 3]
+                    <br>
+                    (Insira aqui uma imagem de resultado)
+                </div>
+            </div>
+
+            <a href="#formulario" class="cta-button cta-primary cta-large">
+                QUERO TIRAR MINHA DÚVIDA COM O COMERCIAL
+            </a>
+            
+        </div>
+    </section>
+</body>
+</html>
